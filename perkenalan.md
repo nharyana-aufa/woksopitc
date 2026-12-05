@@ -38,13 +38,13 @@ Centang saat sudah berhasil mencobanya.
 
 - [x] `git config` — nama dan email sudah diatur
 - [ ] `git init` — folder jadi repository
-- [ ] `git status` — bisa membaca statusnya
-- [ ] `git add` + `git commit` — commit pertamaku (file ini!)
+- [x] `git status` — bisa membaca statusnya
+- [x] `git add` + `git commit` — commit pertamaku (file ini!)
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
 - [ ] `git merge` — berhasil menggabungkan cabang
 - [ ] `git remote add origin` — repo lokal tersambung ke GitHub
 - [ ] `git push` — kodeku sudah ada di GitHub
-- [ ] `git clone` — berhasil mengunduh repository
+- [x] `git clone` — berhasil mengunduh repository
 
 *Terima kasih sudah mengisi! Sampai jumpa di commit berikutnya. 🚀*
