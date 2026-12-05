@@ -1,17 +1,5 @@
 # 👋 Kartu Perkenalan — Workshop Git & GitHub
 
-> **Cara pakai** (hapus bagian ini kalau sudah dibaca)
-> 1. Simpan file ini sebagai `perkenalan.md` di folder latihanmu (folder yang sudah di-`git init`).
-> 2. Ganti semua tulisan `...` dengan jawabanmu. Untuk kotak centang, ubah `[ ]` menjadi `[x]`.
-> 3. Simpan file (Ctrl + S), lalu di terminal:
->    ```bash
->    git add perkenalan.md
->    git commit -m "Perkenalan: <namamu>"
->    ```
-> 4. Opsional: push ke repository GitHub-mu sendiri dengan `git push -u origin main`.
-
----
-
 ## 1. Tentang Aku
 
 - **Nama lengkap:** Nharyana Aufa Ghanniyah Nabihah
@@ -43,8 +31,8 @@ Centang saat sudah berhasil mencobanya.
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
 - [ ] `git merge` — berhasil menggabungkan cabang
-- [ ] `git remote add origin` — repo lokal tersambung ke GitHub
-- [ ] `git push` — kodeku sudah ada di GitHub
+- [x] `git remote add origin` — repo lokal tersambung ke GitHub
+- [x] `git push` — kodeku sudah ada di GitHub
 - [x] `git clone` — berhasil mengunduh repository
 
 *Terima kasih sudah mengisi! Sampai jumpa di commit berikutnya. 🚀*
