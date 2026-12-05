@@ -14,29 +14,29 @@
 
 ## 1. Tentang Aku
 
-- **Nama lengkap:** rizal
-- **Nama panggilan:** rejul
-- **Kampus / Jurusan:** ...
-- **Angkatan:** ...
-- **Asal / domisili:** ...
+- **Nama lengkap:** Nharyana Aufa Ghanniyah Nabihah
+- **Nama panggilan:** Naya
+- **Kampus / Jurusan:** UPN Veteran Yogyakarta / Informatika
+- **Angkatan:** 2026
+- **Asal / domisili:** Medan / Yogyakarta
 
 ## 2. Akun
 
-- **Username GitHub:** ...
-- **Email yang dipakai di GitHub:** ...
-- **LinkedIn / Instagram (opsional):** ...
+- **Username GitHub:** nharyana-aufa
+- **Email yang dipakai di GitHub:** nharyana.nabihah@gmail.com
+- **LinkedIn / Instagram (opsional):** Nharyana Aufa Ghanniyah Nabihah / @nhryaa_na
 
 ## 3. Fun Fact Tentang Aku
 
-...
+Aku tinggal sama 9 kucing
 
----
+Kemarin habis bantai matdis cuy
 
 ## ✅ Checklist Latihanku
 
 Centang saat sudah berhasil mencobanya.
 
-- [ ] `git config` — nama dan email sudah diatur
+- [x] `git config` — nama dan email sudah diatur
 - [ ] `git init` — folder jadi repository
 - [ ] `git status` — bisa membaca statusnya
 - [ ] `git add` + `git commit` — commit pertamaku (file ini!)
